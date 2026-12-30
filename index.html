@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#eef2f8">
+<title>下载安装</title>
+<base href="/">
+<link rel="stylesheet" href="/style.css?v=1798568617">
+</head>
+<body>
+<div class="wrap">
+  <div class="card">
+    <div class="loading" id="loading">
+      <div class="sk" style="width:46%;height:18px"></div>
+      <div class="sk" style="width:64%"></div>
+      <div class="sk" style="width:100%;height:46px;border-radius:14px"></div>
+      <div class="sk" style="width:100%;height:46px;border-radius:14px"></div>
+      <div class="sk" style="width:100%;height:52px;border-radius:16px"></div>
+    </div>
+
+    <div id="appBox" hidden>
+      <div class="head">
+        <img class="icon" id="icon" alt="" hidden>
+        <div class="icon icon-ph" id="iconPh" hidden>?</div>
+        <div style="min-width:0">
+          <div class="name" id="appName"></div>
+          <div class="badges" id="badges"></div>
+        </div>
+      </div>
+      <div class="metalist" id="meta"></div>
+      <button class="btn" id="dlBtn" type="button">⬇ 立即下载安装</button>
+
+      <div class="share">
+        <button class="btn2" id="copyBtn" type="button">🔗 复制链接</button>
+        <div class="shareurl" id="shareUrl">mmff.cc.cd/d/…</div>
+        <div class="bakline">备用下载：<a id="bakLink" href="#" target="_blank" rel="noopener"></a></div>
+      </div>
+      <div class="qrbox" id="qrbox">
+        <img id="qr" alt="二维码">
+        <p>手机扫码直接下载</p>
+      </div>
+    </div>
+
+    <div id="listBox" hidden>
+      <div class="name" style="font-size:18px">全部应用</div>
+      <div class="list" id="list"></div>
+    </div>
+  </div>
+
+  <div class="tip" id="tip" hidden>
+    <h4 id="tipTitle">没有找到这个安装码</h4>
+    <p id="tipText">这个安装码可能已经下架，或者链接输错了。<br>可以让发链接的人重新发一次。</p>
+    <a id="tipLink" href="#" hidden>返回应用列表</a>
+  </div>
+
+  <div class="risk" id="risk" hidden>
+    <div class="risk-head"><span class="ri">⚠️</span>风险提示</div>
+    <div class="risk-body" id="riskBody"></div>
+  </div>
+
+  <div class="trust" id="trust" hidden>
+    <a href="/assets/trust-cert-guide-zh.jpg" target="_blank" rel="noopener">
+      <img src="/assets/trust-cert-guide-zh.jpg" alt="iPhone 信任企业证书教程" loading="lazy">
+    </a>
+  </div>
+</div>
+
+<div class="mask" id="riskMask">
+  <div class="dialog">
+    <div class="dtitle"><span class="ri">⚠️</span>请仔细阅读风险提示</div>
+    <div class="dbody" id="maskBody"></div>
+    <div class="dask">是否确认继续安装？</div>
+    <div class="dfoot">
+      <button class="dcancel" id="riskCancel" type="button">取消</button>
+      <button class="dok" id="riskOk" type="button">我已知晓风险，继续安装</button>
+    </div>
+  </div>
+</div>
+
+<div class="mask" id="copyMask">
+  <div class="dialog">
+    <div class="dtitle">复制链接</div>
+    <div class="dbody">长按下面的地址，选「全选」→「拷贝」就行。</div>
+    <textarea id="copyArea" class="copyarea" readonly rows="3" spellcheck="false"></textarea>
+    <div class="dfoot">
+      <button class="dcancel" id="copyClose" type="button">关闭</button>
+      <button class="dok" id="copySelect" type="button">全选地址</button>
+    </div>
+  </div>
+</div>
+
+<script src="/qrcode.min.js?v=1798566614"></script>
+<script src="/app.js?v=1798568617"></script>
+</body>
+</html>
